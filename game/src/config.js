@@ -1,0 +1,100 @@
+// Game constants, suit definitions, and 1280x720 layout geometry.
+
+export const VIEWPORT = {
+  width: 1280,
+  height: 720,
+};
+
+export const RULES = {
+  startingLife: 30,
+  maxLife: 30,
+  startEnergy: 3,
+  maxEnergy: 8,
+  openingHand: 5,
+  drawPerTurn: 2,
+  maxHand: 7,
+  comboThreshold: 2,
+};
+
+export const SUIT_ORDER = ['ember', 'tide', 'leaf', 'stone'];
+
+export const SUITS = {
+  ember: {
+    id: 'ember',
+    name: 'Ember',
+    shape: 'Flame',
+    primary: '#ff6b2b',
+    bright: '#ffb067',
+    dark: '#4a1b0d',
+    surface: '#2a130c',
+    comboTitle: 'EMBER RESONANCE',
+    comboSummary: '+3 Bonus DMG',
+    comboBonus: { damage: 3, shield: 0, heal: 0, draw: 0, energy: 0 },
+  },
+  tide: {
+    id: 'tide',
+    name: 'Tide',
+    shape: 'Wave',
+    primary: '#2da9ff',
+    bright: '#8dd5ff',
+    dark: '#0d2b47',
+    surface: '#0c1d2e',
+    comboTitle: 'TIDE RESONANCE',
+    comboSummary: 'Draw 1 & 2 DMG',
+    comboBonus: { damage: 2, shield: 0, heal: 0, draw: 1, energy: 0 },
+  },
+  leaf: {
+    id: 'leaf',
+    name: 'Leaf',
+    shape: 'Leaf',
+    primary: '#2fd178',
+    bright: '#89f2b6',
+    dark: '#0e3622',
+    surface: '#0c2317',
+    comboTitle: 'LEAF RESONANCE',
+    comboSummary: '+3 HP & +2 SHD',
+    comboBonus: { damage: 0, shield: 2, heal: 3, draw: 0, energy: 0 },
+  },
+  stone: {
+    id: 'stone',
+    name: 'Stone',
+    shape: 'Diamond',
+    primary: '#a78bfa',
+    bright: '#d8c8ff',
+    dark: '#2c1f52',
+    surface: '#1b1433',
+    comboTitle: 'STONE RESONANCE',
+    comboSummary: '+4 SHD & +1 NRG',
+    comboBonus: { damage: 0, shield: 4, heal: 0, draw: 0, energy: 1 },
+  },
+};
+
+export const LAYOUT = {
+  leftX: 20,
+  leftW: 240,
+  arenaX: 280,
+  arenaW: 760,
+  rightX: 1058,
+  rightW: 202,
+  oppPlateY: 16,
+  oppPlateH: 204,
+  logBoxY: 232,
+  logBoxH: 236,
+  playerPlateY: 480,
+  playerPlateH: 222,
+  oppHandY: 14,
+  tableY: 128,
+  tableH: 342,
+  oppRowY: 140,
+  bannerY: 284,
+  bannerH: 34,
+  playerRowY: 326,
+  playerHandY: 492,
+  handCardW: 134,
+  handCardH: 196,
+  tableCardW: 118,
+  tableCardH: 134,
+  oppBackW: 74,
+  oppBackH: 98,
+  endTurnRect: { x: 1058, y: 568, w: 202, h: 116 },
+};
